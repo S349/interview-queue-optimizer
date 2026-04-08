@@ -20,6 +20,6 @@ This script takes a raw spreadsheet of candidate choices and outputs a perfectly
 * OpenPyXL (Excel formatting and output generation)
 
 ## How to Run
-1. Ensure your input file is named `schedule.xlsx` and placed in the same directory.
+1. Ensure your input file is named `mock_schedule.xlsx` and placed in the same directory.
 2. Run `career_fair_scheduler.py`.
 3. The script will output the optimal schedule, a grid log, and a candidate summary to your folder.
